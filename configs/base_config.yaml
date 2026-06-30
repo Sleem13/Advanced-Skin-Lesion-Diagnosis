@@ -1,0 +1,10 @@
+# Model & Training Hyperparameters
+model:
+  name: 'efficientnet_b0'
+  pretrained: true
+  num_classes: 7  # e.g., HAM10000 classes
+
+dataset:
+  img_size: 224
+  batch_size: 32
+  val_split: 0.2
