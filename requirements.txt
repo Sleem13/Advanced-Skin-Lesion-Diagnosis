@@ -1,5 +1,211 @@
-pandas
-numpy
-scikit-learn
-matplotlib
+# ==========================================================
+# Advanced Skin Lesion Diagnosis with Explainable AI
+# Requirements
+# Python >= 3.12
+# ==========================================================
+
+# =========================
+# Core
+# =========================
+numpy>=2.3.0
+pandas>=2.3.0
+scipy>=1.16.0
+
+# =========================
+# Computer Vision
+# =========================
+opencv-python>=4.12.0
+Pillow>=11.3.0
+imagehash>=4.3.2
+
+# =========================
+# Visualization
+# =========================
+matplotlib>=3.10.0
+plotly>=6.2.0
+
+# =========================
+# Machine Learning
+# =========================
+scikit-learn>=1.7.0
+
+# =========================
+# Explainability
+# =========================
+captum>=0.8.0
+
+# =========================
+# Hyperparameter Optimization
+# =========================
+optuna>=4.4.0
+
+# =========================
+# Experiment Tracking
+# =========================
+mlflow>=3.1.0
+tensorboard>=2.20.0
+
+# =========================
+# Web Application
+# =========================
+streamlit>=1.46.0
+
+# =========================
+# Progress Bars
+# =========================
+tqdm>=4.67.0
+
+# =========================
+# Utilities
+# =========================
+PyYAML>=6.0.2
+python-dotenv>=1.1.1
+joblib>=1.5.1
+
+# =========================
+# Graph Processing
+# =========================
+networkx>=3.5
+
+# =========================
+# Notebook
+# =========================
+jupyter>=1.1.1
+ipykernel>=6.30.0
+notebook>=7.4.0
+
+# =========================
+# Image Augmentation
+# =========================
+albumentations>=2.0.8
+
+# =========================
+# Model Summary
+# =========================
+torchinfo>=1.8.0
+
+# =========================
+# ONNX Export
+# =========================
+onnx>=1.18.0
+onnxruntime>=1.22.0
+
+# =========================
+# Configuration Validation
+# =========================
+pydantic>=2.11.0
+
+# =========================
+# File Formats
+# =========================
+openpyxl>=3.1.5
+
+# =========================
+# Logging
+# =========================
+rich>=14.0.0
+
+# =========================
+# Testing
+# =========================
+pytest>=8.4.0
+pytest-cov>=6.2.0
+
+# =========================
+# Code Quality
+# =========================
+black>=25.1.0
+isort>=6.0.1
+flake8>=7.3.0
+
+# =========================
+# Type Checking
+# =========================
+mypy>=1.17.0
+
 ImageHash
+
+# Core
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+imbalanced-learn
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+timm
+
+# Image Processing
+opencv-python
+Pillow
+albumentations
+imageio
+
+# Progress & Utilities
+tqdm
+rich
+psutil
+
+# Notebook
+jupyter
+notebook
+ipykernel
+
+# Explainability
+grad-cam
+captum
+
+# Hugging Face
+transformers
+datasets
+accelerate
+evaluate
+
+# TensorBoard
+tensorboard
+
+# Metrics
+torchmetrics
+
+# File handling
+openpyxl
+xlrd
+
+# Configuration
+PyYAML
+
+# Model Summary
+torchinfo
+
+# Experiment Tracking (optional)
+wandb
+
+# Dataset Download
+kaggle
+
+# Dimensionality Reduction
+umap-learn
+
+# Clustering
+hdbscan
+
+# Hyperparameter Optimization
+optuna
+
+# Serialization
+joblib
+
+# Optional Segmentation
+segmentation-models-pytorch
+
+
